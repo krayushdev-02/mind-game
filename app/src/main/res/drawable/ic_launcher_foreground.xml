@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Sparkles / Rays -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M54,12 L56,22 L66,24 L56,26 L54,36 L52,26 L42,24 L52,22 Z" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M24,42 L26,48 L32,50 L26,52 L24,58 L22,52 L16,50 L22,48 Z" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M84,42 L86,48 L92,50 L86,52 L84,58 L82,52 L76,50 L82,48 Z" />
+
+    <!-- Smiling Star body (centered) -->
+    <!-- Points: Top (54,28), Right-Top (72,44), Right-Bottom (65,68), Left-Bottom (43,68), Left-Top (36,44) -->
+    <!-- With curves to make it rounded and friendly -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 54,28 
+                          C 55,30 67,41 68,42 
+                          C 70,43 83,43 84,45 
+                          C 85,47 75,56 74,57 
+                          C 73,58 77,71 76,73 
+                          C 75,75 63,67 62,67 
+                          C 61,67 49,75 48,73 
+                          C 47,71 51,58 50,57 
+                          C 49,56 39,47 40,45 
+                          C 41,43 54,43 56,42 Z" />
+
+    <!-- Cute Cheeks -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M 45,56 A 3,3 0 1,1 45,50 A 3,3 0 1,1 45,56 Z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M 69,56 A 3,3 0 1,1 69,50 A 3,3 0 1,1 69,56 Z" />
+
+    <!-- Cartoon Eyes -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M 47,48 A 2.5,2.5 0 1,1 47,43 A 2.5,2.5 0 1,1 47,48 Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M 61,48 A 2.5,2.5 0 1,1 61,43 A 2.5,2.5 0 1,1 61,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 46.5,45 A 0.8,0.8 0 1,1 46.5,43.4 A 0.8,0.8 0 1,1 46.5,45 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 60.5,45 A 0.8,0.8 0 1,1 60.5,43.4 A 0.8,0.8 0 1,1 60.5,45 Z" />
+
+    <!-- Wide Happy Smile -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M 50,52 Q 54,57 58,52 C 58,52 57.5,55 54,55 C 50.5,55 50,52 50,52 Z" />
+</vector>

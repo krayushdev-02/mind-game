@@ -1,0 +1,6 @@
+{
+  "name": "Mind Games",
+  "description": "A colorful, timed memory and logic puzzle game designed for children in Class 1 to 5 to improve their cognitive and memory skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
